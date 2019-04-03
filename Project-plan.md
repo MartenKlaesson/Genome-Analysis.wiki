@@ -56,7 +56,7 @@ I will stick to the time checkpoints provided in the labmanual:
 12/4 Genome Assembly
 24/4 Transcriptome assembly
 2/5 Genome annotation
-7/5 RNA mapping
+7/5 RNA mapping / Differential expression analysis
 So by the seventh of may all the data shouldve been run and ill focus on analyzing the outcome. 
 
 ## What types of data will you be handling? How much space do you need in order to
