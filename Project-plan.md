@@ -1,44 +1,45 @@
-### Paper 5 - project plan
+# Paper 5 - project plan
 
 ## What is the aim of your project? What question(s) do you want to answer with your research?
+
 My personal aim with this project is to learn how to handle genetic data. How to handle the data from its raw format to be able to make conclusion from the data is a knowledge i’m very eager to learn. Can we find clues in the transcriptomic analysis about the fruits odor? Is there any specific upregulation explaining this phenomena?
 
 ## What type of analyses will you perform in order to answer these questions? And in which order? Which softwares will you use? Are there any time bottlenecks? If so, can you identify any analyses that will require longer times?
 
-# 1 Genome assembly of PacBio reads.
+### 1 Genome assembly of PacBio reads.
 Software used for Pacbio data will be:
 Canu. This will take 17 hours on 4 cores. This might potentially be a bottleneck, but the plan is to start with the assembly quality assessment and transcriptomic data while this is running. 
 
-# 2 Assembly quality assessment. 
+### 2 Assembly quality assessment. 
 Trimmomatic - just for one sample. Will be done before and after trimming.
 As i’ve understood our big sample is already trimmed so this will be done on a test sample. This means we can run this at the same time as Canu is running. 
 
-# 3 Correct the assembly with Illumina reads. 
+### 3 Correct the assembly with Illumina reads. 
 Pilon will be used for assembly improvement. - 30 min  on 2 cores
 
-# 4 Structural and functional annotation.
+### 4 Structural and functional annotation.
 Maker2 - says 12h  on 4 cores and  6h  on 4 cores, but i guess it’s a typo. 
 Will use the version 3.01.1-beta
 
-# 5 Transcriptome Reads preprocessing: trimming + quality check (before and after) 
+### 5 Transcriptome Reads preprocessing: trimming + quality check (before and after) 
 Trimmomatic will be used for the trimming before transcriptome assembly.
 FastQC will be used before and after the trimming. 
 
-# 6 Transcriptome assembly.
+### 6 Transcriptome assembly.
 The transcriptome assembly will be done with trinity. 5.5 hours on 4 cores.
 
 
-# 7 Differential expression analyses.
+### 7 Differential expression analyses.
 will be done using Deseq2.
 
 
-#  Biological interpretation of the results. 
+##  Biological interpretation of the results. 
 
 Will be done when all the analysis has been done. 
 
-# The following analyses will be done if theres enough time and when everything else is done. 
+## The following analyses will be done if theres enough time and when everything else is done. 
 
-Extra analyses: ● Assembly with different parameters. ● Assembly evaluation with more than one method. ● Deeper analyses of differential expression analyses: e.g. different comparisons
+Extra analyses: ● Assembly wi thdifferent parameters. ● Assembly evaluation with more than one method. ● Deeper analyses of differential expression analyses: e.g. different comparisons
 
 
 ## What is the time frame for your project? Can you define some time checkpoints for
