@@ -1,11 +1,10 @@
-***
 # Paper 5 - project plan
 ***
 
 ## What is the aim of your project? What question(s) do you want to answer with your research?
 
 My personal aim with this project is to learn how to handle genetic data. How to handle the data from its raw format to be able to make conclusion from the data is a knowledge i’m very eager to learn. Can we find clues in the transcriptomic analysis about the fruits odor? Is there any specific upregulation explaining this phenomena?
-
+***
 ## What type of analyses will you perform in order to answer these questions? And in which order? Which softwares will you use? Are there any time bottlenecks? If so, can you identify any analyses that will require longer times?
 
 ### 1 Genome assembly of PacBio reads.
@@ -34,15 +33,18 @@ The transcriptome assembly will be done with trinity. 5.5 hours on 4 cores.
 ### 7 Differential expression analyses.
 will be done using Deseq2.
 
+***
 
 ##  Biological interpretation of the results. 
 
 Will be done when all the analysis has been done. 
+***
 
 ## The following analyses will be done if theres enough time and when everything else is done. 
 
 Extra analyses: ● Assembly wi thdifferent parameters. ● Assembly evaluation with more than one method. ● Deeper analyses of differential expression analyses: e.g. different comparisons
 
+***
 
 ## What is the time frame for your project? Can you define some time checkpoints for
 when you should have finished certain analyses? When do you need to have finished
@@ -63,9 +65,11 @@ you work and manage your available space!)
 
 As of now i know that i'll work with DNA and RNA data. The raw data will be quite large. Ill use github for code, and ill save bigger data on my computer or on the virtual machine.
 
+***
 
 ## How will you organize your data? (see “Project Organization”)
 
 As mentioned ill separate data and code. Data will be saved on my computer and the Code on github. Ill make sure to compress the files that are being stored in uppmax. There is an example in the lab manual on a structure how to save your data that i'll follow. Its based on separating data (metadata, raw data and trimmed data), code, and analyses (trimming software, genome assembly and structural annotation).
 
+***
 
