@@ -1,6 +1,6 @@
-<c>![](https://d1whtlypfis84e.cloudfront.net/guides/wp-content/uploads/2018/03/26114007/Project-Management-Plan.jpeg)</c>
-
+***
 # Paper 5 - project plan
+***
 
 ## What is the aim of your project? What question(s) do you want to answer with your research?
 
