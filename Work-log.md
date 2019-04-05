@@ -15,3 +15,18 @@ After consultation with the lab teacher carl, we decided to try and run the whol
 * Run the whole genome assembly on 4 cores. Estimated runtime is 17 hours. 
 
 <hr>
+
+## 2019-04-05
+The first thing i did was to have a look at the genome assembly that has been been running over the night. The run seem to have been successful and all the data is there. No trimming had to be done since the illumina files were trimmed already. No quality assesment either since according to lab teacher it wasnt needed on dna sequences. We had to align the illumina sequences to our genome scaffold. This was done using a program called BWA. The last thing we did was to allocate 5 hours for a BWA run which hopefully will succeed. 
+
+## tldr:
+* Check genome assembly. seemed fine
+* Realize no trimming was needed
+* No quality check
+* Aligned the illumina sequences to the genome scaffold using BWA
+
+<hr>
+
+
+
+
