@@ -12,8 +12,9 @@ Software used for Pacbio data will be:
 Canu. This will take 17 hours on 4 cores. This might potentially be a bottleneck, but the plan is to start with the assembly quality assessment and transcriptomic data while this is running. 
 
 ### 2 Assembly quality assessment. 
-Trimmomatic - just for one sample. Will be done before and after trimming.
-As i’ve understood our big sample is already trimmed so this will be done on a test sample. This means we can run this at the same time as Canu is running. 
+FastQC won't be used as we're dealing with DNA data. This is used mainly for RNA data (According to lab teacher)
+Our illumina reads are already trimmed as well so we wont need to do that atm.
+We will align our illumina reads to the genome using program BWA. Hopefully this'll give an output of .BAM files which is needed in the next step when we correct the assembly using Pilon.
 
 ### 3 Correct the assembly with Illumina reads. 
 Pilon will be used for assembly improvement. - 30 min  on 2 cores
