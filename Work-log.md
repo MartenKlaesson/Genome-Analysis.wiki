@@ -32,6 +32,7 @@ The first thing i did was to have a look at the genome assembly that has been be
 ## 2019-04-11
 Started the day by converting our BWA sam file to .bam
 Next thing we did was to run pilon. It didn't work on 2 cores so we sent  a sbatch request with 4 cores and 30 min runtime. Run was succesful and saved in Pilon_run as Pilon_output.fasta 
+Tommorow we'll start 5 hour alignment. Create a for loop etc
 
 
 ## tldr:
