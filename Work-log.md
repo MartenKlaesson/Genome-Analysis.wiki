@@ -27,6 +27,15 @@ The first thing i did was to have a look at the genome assembly that has been be
 
 <hr>
 
+<hr>
+
+## 2019-04-11
+Started the day by converting our BWA sam file to .bam
+Next thing we did was to run pilon. 
+
+## tldr:
+* Check genome assembly. seemed fine
+
 
 
 
