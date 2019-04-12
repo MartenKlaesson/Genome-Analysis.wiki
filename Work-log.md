@@ -25,7 +25,7 @@ The first thing i did was to have a look at the genome assembly that has been be
 * No quality check
 * Aligned the illumina sequences to the genome scaffold using BWA
 
-<hr>
+
 
 <hr>
 
@@ -36,6 +36,13 @@ Tommorow we'll start 5 hour alignment. Create a for loop etc
 
 
 ## tldr:
+* Convert files to .bam
+* run Pilon
+* Prepare for tophat
 
+<hr>
+
+## 2019-04-12
+Ran Tophat after lots of struggle to get the code right. 
 
 
