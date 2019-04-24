@@ -46,4 +46,4 @@ Tommorow we'll start 5 hour alignment. Create a for loop etc
 Ran Tophat after lots of struggle to get the code right. 
 
 ## 2019-04-24 
-Back after easter. Starting with looking at outfiles from tophat.
+Back after easter. Starting with looking at outfiles from tophat. In order to get on with the next step on the transcriptome files they had to be sorted. So i did the sorting with samtools. saved them in /home/martene/Genome_Analysis/Analysis/Bowtie2_Tophat/transcriptome_alignment_sorted_2019-04-24. 
