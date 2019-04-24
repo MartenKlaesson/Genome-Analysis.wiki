@@ -45,4 +45,5 @@ Tommorow we'll start 5 hour alignment. Create a for loop etc
 ## 2019-04-12
 Ran Tophat after lots of struggle to get the code right. 
 
-
+## 2019-04-24 
+Back after easter. Starting with looking at outfiles from tophat.
