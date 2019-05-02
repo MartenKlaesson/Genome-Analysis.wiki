@@ -49,4 +49,8 @@ Ran Tophat after lots of struggle to get the code right.
 Back after easter. Starting with looking at outfiles from tophat. In order to get on with the next step on the transcriptome files they had to be sorted. So i did the sorting with samtools. saved them in /home/martene/Genome_Analysis/Analysis/Bowtie2_Tophat/transcriptome_alignment_sorted_2019-04-24.
 
 ## 2019-04-25
-Started the day by running trinity which seemed quite straight forward. i sbatched the file "Genome_guided_trinity.sh". This will hopefully w00000000rk...............
+Started the day by running trinity which seemed quite straight forward. i sbatched the file "Genome_guided_trinity.sh". This will hopefully work.
+
+## 2019-05-02
+
+The genome guided assembly doesnt seem to work due to "quota exceeded". Trying again by merging all the reads and running  again. Will also move some files to clear up more space.
