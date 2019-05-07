@@ -54,3 +54,7 @@ Started the day by running trinity which seemed quite straight forward. i sbatch
 ## 2019-05-02
 
 The genome guided assembly doesnt seem to work due to "quota exceeded". Trying again by merging all the reads and running  again. Will also move some files to clear up more space.
+
+
+## 2019-05-07 There has been two weeks now with trinity not working. Starting the day by reading up on the next step. Hopefully we'll get some help to be abwel to proceed.
+
