@@ -64,3 +64,10 @@ There has been two weeks now with trinity not working. Starting the day by readi
 
 By only using 4 scaffolds instead of all of them we managed to reduce the size a lot. So by doing so i managed to get trinity to work. With the trinity done i started to run maker for the genome annotation. The first part of maker was succeded and am now running the second one. 
 
+## 2019-05-16 
+
+First part of maker was succesful, but the following steps didnt work. (train with hmm), run maker again... So i decided to remove the data from the first maker run and start over again.. 
+
+
+
+
