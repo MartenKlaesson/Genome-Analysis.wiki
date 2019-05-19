@@ -69,5 +69,9 @@ By only using 4 scaffolds instead of all of them we managed to reduce the size a
 First part of maker was succesful, but the following steps didnt work. (train with hmm), run maker again... So i decided to remove the data from the first maker run and start over again.. 
 
 
+## 2019-05-19
+
+The new maker was succesful. I found about 1000 genes instead of 43. Not sure if this is better tho. However, when proceeding with the maker step 2 (train hmm) i found 0 genes after that. This seem to be a problem for most ppl with our paper and we'll proceed anyways..
+
 
 
