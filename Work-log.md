@@ -65,39 +65,44 @@ Tophat.sh
 
 ## 2019-04-24 
 Back after easter. Starting with looking at outfiles from tophat. In order to get on with the next step on the transcriptome files they had to be sorted. So i did the sorting with samtools. saved them in /home/martene/Genome_Analysis/Analysis/Bowtie2_Tophat/transcriptome_alignment_sorted_2019-04-24.
+<hr>
 
 ## 2019-04-25
 Started the day by running trinity, a program used for transcriptome assembly. It seemed quite straight forward. i sbatched the file "Genome_guided_trinity.sh". This will hopefully work.
 The following code was sbatched: Genome_guided_trinity.sh
+<hr>
 
 ## 2019-05-02
 
 The genome guided assembly doesnt seem to work due to "quota exceeded". This means that my storage space is out. Trying again by merging all the reads and running  again. Will also move some files to the "proj" folder to clear up more space.
-
+<hr>
 
 ## 2019-05-07 
 
 Still problems with quota exceeded. There has been two weeks now with trinity not working. Starting the day by reading up on the next step to prepare for how to proceed once this step is sorted. 
+<hr>
 
 ## 2019-05-15
 
 By only using 4 scaffolds instead of all of them we managed to reduce the size a lot. It was enough to use one scaffold from aril, leaf, stem and root each. So by doing so i managed to get trinity to work. With the trinity done i started to run maker for the genome annotation. The first part of maker was succeded and am now running the second one. 
 The script that i used when i managed to get trinity to work: Genome_guided_trinity_v2.sh
+<hr>
 
 ## 2019-05-16 
 
 First part of maker was succesful, but the following steps didnt work. This is where we trained with hmm. The model said that it found 0 genes so i decided to delete maker and run it again. 
-
+<hr>
 
 ## 2019-05-19
 
 The new maker was succesful at the first step again. I found about 1000 gene. However, when proceeding with the maker step 2 (train hmm) i found 0 genes again after that. This seem to be a problem for most ppl with our paper.
+<hr>
 
 ## 2019-05-20
 After rerunning maker several times we decided to have a look at my genome assembly with quast. It showed that we had 650 contigs, where i was supposed to have just one. We made the conclussion that our assembly might in to bad shape to continue with. With the labteacher alejandro approval i decided to proceed with the same scaffold downloaded from NCBI. 
 The first maker run showed 900 genes, but once again the second run with maker failed. 
 I'll try one last time to run maker again, and if it doesn't work i'll proceed with Augustus anyway.
-
+<hr>
 
 
 
