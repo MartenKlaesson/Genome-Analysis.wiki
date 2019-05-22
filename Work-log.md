@@ -33,8 +33,11 @@ The first thing i did was to have a look at the genome assembly that has been be
 
 ## 2019-04-11
 Started the day looking at the BWA output. The output was in .SAM format, and Pilon uses .BAM files so i started by compressing our BWA sam file. It also needed to indexed to sorted. This was done using the following code:
+
 Bam compress: samtools view -S -b BWA.sam > BWA.bam
+
 Bam sort: samtools sort BWA.bam -o BWA.sorted.bam
+
 Bam index: samtools index -b BWA.sorted.bam
 
 Next thing we did was to run pilon. It didn't work on 2 cores so we sent a sbatch request with 4 cores and 30 min run time.
