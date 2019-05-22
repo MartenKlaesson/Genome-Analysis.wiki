@@ -60,9 +60,8 @@ I will stick to the time checkpoints provided in the labmanual:
 7/5 RNA mapping / Differential expression analysis
 So by the seventh of may all the data shouldve been run and ill focus on analyzing the outcome. 
 
-## What types of data will you be handling? How much space do you need in order to
-## store those data? (You might not know that in advance, but pay attention to this as
-## you work and manage your available space!)
+## What types of data will you be handling? How much space do you need in order to store those data?
+
 
 As of now i know that i'll work with DNA and RNA data. The raw data will be quite large. Ill use github for code, and ill save bigger data on my computer or on the virtual machine.
 
