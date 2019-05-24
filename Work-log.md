@@ -106,6 +106,7 @@ After rerunning maker several times we decided to have a look at my genome assem
 The first maker run showed 900 genes, but once again the second run with maker failed. 
 I'll try one last time to run maker again, and if it doesn't work i'll proceed with Augustus anyway.
 <hr>
-
-
+## 2019-05-24
+Giving up on Augustus/maker since it doesn't seem to work. With alejandros blessing i decided to use the annotation from NCBI instead. I ran a eggnogmapper on 
+the protein sequence for our scaffold to se what kind of proteins we have.
 
