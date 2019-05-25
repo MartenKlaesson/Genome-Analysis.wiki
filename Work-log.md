@@ -109,4 +109,17 @@ I'll try one last time to run maker again, and if it doesn't work i'll proceed w
 ## 2019-05-24
 Giving up on Augustus/maker since it doesn't seem to work. With alejandros blessing i decided to use the annotation from NCBI instead. I ran a eggnogmapper on 
 the protein sequence for our scaffold to se what kind of proteins we have.
+Ran tophat to align our transcriptome reads to align it to the downloaded assembly using the script:
+Tophat.sh
+Then sorted them with:
+tophat_align_sort.sh
+Once this was done i ran htseq count to see how many transcriptome reads map to each feature. 
+That was done with the following script: htseq_count.sh
+
+## 2019-05-25
+Starting the differential expression analysis in r using the DESeq. I used 4 different transcriptome samples, from leaf,stem,root and root. 
+Managed to do a PCA plot showing the variation between the aril and non-aril. 
+Also used a heat mat to visualize my results. 
+
+
 
