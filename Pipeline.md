@@ -24,8 +24,8 @@ Output from BWA was in .sam format. Pilon assembly correction requires .bam file
 `Bam sort: samtools sort BWA.bam -o BWA.sorted.bam`
 `Bam index: samtools index -b BWA.sorted.bam`
 
-![](https://sv.wikipedia.org/wiki/Gmail#/media/File:Gmail_Icon.png)
 
+<img align="left" src="https://imgur.com/a/7dQsDwA" width="500" > ![](https://imgur.com/a/7dQsDwA)
 ## Pilon
 
 
