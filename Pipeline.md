@@ -84,7 +84,7 @@ Sorted the output from tophat with samtools in the same way i did earlier in the
 
 
 ## Trinity
-`Trinity assembles transcript sequences from Illumina RNA-Seq data.`
+_Trinity assembles transcript sequences from Illumina RNA-Seq data._
 
 Ran Trinity transcript assembly on our transcriptome reads. We used a genome guided assembly.
 
