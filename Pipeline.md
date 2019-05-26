@@ -88,14 +88,14 @@ Sorted the output from tophat with samtools in the same way i did earlier in the
 
 Ran Trinity transcript assembly on our transcriptome reads. We used a genome guided assembly.
 
-_for file in /home/martene/Genome_Analysis/Analysis/Bowtie2_Tophat/transcriptome_alignment_sorted_2019-04-24/*.bam_
-_do_
-	_output=$(basename $file)_
+`for file in /home/martene/Genome_Analysis/Analysis/Bowtie2_Tophat/transcriptome_alignment_sorted_2019-04-24/*.bam`
+`do_`
+	`_output=$(basename $file)`
   
- _Trinity --genome_guided_bam $file  --output /home/martene/Genome_Analysis/Analysis/Bowtie2_Tophat/transcriptome_alignment_sorted_2019-04-24/trinity_out_${output%.bam} \_
-         _--genome_guided_max_intron 10000 \_
-         _--max_memory 20G --CPU 4 _
-_done_
+ `Trinity --genome_guided_bam $file  --output /home/martene/Genome_Analysis/Analysis/Bowtie2_Tophat/transcriptome_alignment_sorted_2019-04-24/trinity_out_${output%.bam} \`
+         `--genome_guided_max_intron 10000 \`
+         `--max_memory 20G --CPU 4 `
+`done`
 
 # Annotation
 
