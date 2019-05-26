@@ -56,7 +56,7 @@ trimmomatic code
 `java -jar /sw/apps/bioinfo/trimmomatic/0.36/rackham/trimmomatic-0.36.jar PE -threads 2 \ /home/martene/Genome_Analysis/Raw_Data/transcriptome/untrimmed/SRR6040095_scaffold_10.1.fastq.gz \ /home/martene/Genome_Analysis/Raw_Data/transcriptome/untrimmed/SRR6040095_scaffold_10.2.fastq.gz \ -baseout SRR6040095_scaffold_10.2.fastq.gz LEADING:3 TRAILING:3`
 
 fastQC code
-`fastqc /home/martene/Genome_Analysis/Raw_Data/transcriptome/untrimmed/ /home/martene/Genome_Analysis/Raw_Data/transcriptome/trimmed`
+fastqc -o . SRR4050095_scaffold_10_trimmed_1P SRR06040095_scaffold_10_trimmed_2P
 
 
 
