@@ -38,7 +38,7 @@ _Pilon is a software tool which can be used to automatically improve draft assem
 
 To correct our assembly with the illumina reads we ran Pilon. It was done on 4 cores for 30 mins. The input was my newly created .bam file along with our genome assembly. 
 
-pilon --genome /home/martene/Genome_Analysis/Analysis/Genome_Assembly/Genome_Assembly.contigs.fasta --bam /home/martene/Genome_Analysis/Analysis/Scratch/BWA.sorted.bam --diploid --threads 4 --output /home/martene/Genome_Analysis/Analysis/Pilon_run/Pilon_output 
+`pilon --genome /home/martene/Genome_Analysis/Analysis/Genome_Assembly/Genome_Assembly.contigs.fasta --bam /home/martene/Genome_Analysis/Analysis/Scratch/BWA.sorted.bam --diploid --threads 4 --output /home/martene/Genome_Analysis/Analysis/Pilon_run/Pilon_output `
 
 # Transcriptome
 
