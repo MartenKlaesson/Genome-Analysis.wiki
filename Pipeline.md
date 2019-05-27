@@ -4,7 +4,7 @@ This pipeline describes what program i've used and in what order. It's meant to 
 The data was managed using a file structure in rackham along with github. I created folders for Analysis, Code and Raw data. The Code folder was linked straight to github so i could write batch scripts in github and then just pull them to my Code folder.  
 
 # Genome
-
+![](https://github.com/MartenKlaesson/Genome-Analysis/blob/master/results/Genome_assembly_pipeline.PNG)
 ## Canu
 _Canu is a Genome Assembler and is designed for noisy long-read data from PacBio and Nanopore_
 
@@ -41,7 +41,7 @@ To correct our assembly with the illumina reads we ran Pilon. It was done on 4 c
 `pilon --genome /home/martene/Genome_Analysis/Analysis/Genome_Assembly/Genome_Assembly.contigs.fasta --bam /home/martene/Genome_Analysis/Analysis/Scratch/BWA.sorted.bam --diploid --threads 4 --output /home/martene/Genome_Analysis/Analysis/Pilon_run/Pilon_output `
 
 # Transcriptome
-
+![](https://github.com/MartenKlaesson/Genome-Analysis/blob/master/results/Transcriptome_assembly_pipeline.PNG)
 
 ## Trimmomatic & FastQC
 _Trimmomatic is a fast, multithreaded command line tool that can be used to trim and crop_
